@@ -23342,5 +23342,28 @@
         "percent": 20.0
       }
     ]
+  },
+  {
+    "date": "2026-11-29",
+    "title": "Sonntagsfrage: Welcher ist der bisher beste Teil von Warhammer 40.000 - Dawn of War?",
+    "votes": 169,
+    "url": "/news/357070/sonntagsfrage-welcher-ist-der-bisher-beste-teil-von-warhammer-40000-dawn-of-war",
+    "options": [
+      {
+        "label": "Dawn of War",
+        "votes": 106,
+        "percent": 63.0
+      },
+      {
+        "label": "Dawn of War 2",
+        "votes": 46,
+        "percent": 27.0
+      },
+      {
+        "label": "Dawn of War 3",
+        "votes": 17,
+        "percent": 10.0
+      }
+    ]
   }
 ]
