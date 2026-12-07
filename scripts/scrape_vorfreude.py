@@ -578,6 +578,23 @@ def _merge_user_items(existing: list[dict], new: list[dict]) -> list[dict]:
     return merged
 
 
+def _unseen_comments(comments_raw: list[dict], seen_raw: list[dict]) -> list[dict]:
+    """Return *comments_raw* reduced to comment texts not in *seen_raw* under any username.
+
+    parse_comments() joins a user's comments with a blank line, so each entry is
+    split back into single comments. Matching by text alone keeps a comment from
+    being enriched again when only its author's name changed, e.g. a deleted
+    account now shown as "unregistriert"; its items stay with the original name.
+    """
+    seen = {part for c in seen_raw for part in (c.get("text") or "").split("\n\n")}
+    unseen = []
+    for c in comments_raw:
+        parts = [p for p in (c.get("text") or "").split("\n\n") if p not in seen]
+        if parts:
+            unseen.append({**c, "text": "\n\n".join(parts)})
+    return unseen
+
+
 def _scrape_article(
     url: str,
     existing_entry: dict | None,
@@ -616,8 +633,7 @@ def _scrape_article(
         print(f"    extracted items from {len(user_items)} users", flush=True)
     elif enrich and reuse_user_items:
         seen_raw = existing_entry.get("comments_raw") or []
-        seen = {(c.get("username"), c.get("text")) for c in seen_raw}
-        new_comments = [c for c in comments_raw if (c.get("username"), c.get("text")) not in seen]
+        new_comments = _unseen_comments(comments_raw, seen_raw)
         if not seen_raw:
             print("    skipping enrichment — user_items populated but no stored comments to diff against", flush=True)
         elif not new_comments:

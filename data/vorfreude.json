@@ -102171,27 +102171,6 @@
             "category": "misc"
           }
         ]
-      },
-      {
-        "username": "unregistriert",
-        "items": [
-          {
-            "title": "Civilization 7",
-            "category": "game"
-          },
-          {
-            "title": "Airline Tycoon",
-            "category": "game"
-          },
-          {
-            "title": "The Legend of Zelda - Ocarina of Time (Switch 2)",
-            "category": "game"
-          },
-          {
-            "title": "World of WarCraft - Forever",
-            "category": "game"
-          }
-        ]
       }
     ],
     "item_stats": {
@@ -102963,19 +102942,17 @@
         ]
       },
       "Civilization 7": {
-        "count": 2,
+        "count": 1,
         "category": "game",
         "mentioners": [
-          "user:Maestro84",
-          "user:unregistriert"
+          "user:Maestro84"
         ]
       },
       "Airline Tycoon": {
-        "count": 2,
+        "count": 1,
         "category": "game",
         "mentioners": [
-          "user:Maestro84",
-          "user:unregistriert"
+          "user:Maestro84"
         ]
       },
       "The Legend of Zelda - Ocarina of Time": {
@@ -102986,11 +102963,10 @@
         ]
       },
       "World of WarCraft - Forever": {
-        "count": 2,
+        "count": 1,
         "category": "game",
         "mentioners": [
-          "user:Maestro84",
-          "user:unregistriert"
+          "user:Maestro84"
         ]
       },
       "Saber Rider und die Star Sheriffs": {
@@ -103258,13 +103234,6 @@
         "category": "misc",
         "mentioners": [
           "user:AlexCartman"
-        ]
-      },
-      "The Legend of Zelda - Ocarina of Time (Switch 2)": {
-        "count": 1,
-        "category": "game",
-        "mentioners": [
-          "user:unregistriert"
         ]
       }
     }
@@ -104343,39 +104312,6 @@
             "category": "film_series"
           }
         ]
-      },
-      {
-        "username": "unregistriert",
-        "items": [
-          {
-            "title": "The Legend of Zelda - Ocarina of Time",
-            "category": "game"
-          },
-          {
-            "title": "World of WarCraft - Forever",
-            "category": "game"
-          },
-          {
-            "title": "Stargate SG1",
-            "category": "film_series"
-          },
-          {
-            "title": "Blade Runner",
-            "category": "film_series"
-          },
-          {
-            "title": "Blade Runner 2049",
-            "category": "film_series"
-          },
-          {
-            "title": "Panem",
-            "category": "film_series"
-          },
-          {
-            "title": "Godzilla",
-            "category": "film_series"
-          }
-        ]
       }
     ],
     "item_stats": {
@@ -104460,14 +104396,13 @@
         ]
       },
       "The Legend of Zelda - Ocarina of Time": {
-        "count": 5,
+        "count": 4,
         "category": "game",
         "mentioners": [
           "editor:benjamin_braun",
           "editor:hagen_gehritz",
           "editor:kai_schmidt",
-          "user:Maestro84",
-          "user:unregistriert"
+          "user:Maestro84"
         ]
       },
       "Grand Theft Auto VI": {
@@ -104613,14 +104548,13 @@
         ]
       },
       "World of WarCraft - Forever": {
-        "count": 5,
+        "count": 4,
         "category": "game",
         "mentioners": [
           "editor:christian_burtchen",
           "editor:jens_bremicker",
           "user:Maestro84",
-          "user:Toxoplasmaa",
-          "user:unregistriert"
+          "user:Toxoplasmaa"
         ]
       },
       "Football Manager": {
@@ -104930,44 +104864,39 @@
         ]
       },
       "Stargate SG1": {
-        "count": 2,
+        "count": 1,
         "category": "film_series",
         "mentioners": [
-          "user:Maestro84",
-          "user:unregistriert"
+          "user:Maestro84"
         ]
       },
       "Blade Runner": {
-        "count": 2,
+        "count": 1,
         "category": "film_series",
         "mentioners": [
-          "user:Maestro84",
-          "user:unregistriert"
+          "user:Maestro84"
         ]
       },
       "Blade Runner 2049": {
-        "count": 2,
+        "count": 1,
         "category": "film_series",
         "mentioners": [
-          "user:Maestro84",
-          "user:unregistriert"
+          "user:Maestro84"
         ]
       },
       "Panem": {
-        "count": 2,
+        "count": 1,
         "category": "film_series",
         "mentioners": [
-          "user:Maestro84",
-          "user:unregistriert"
+          "user:Maestro84"
         ]
       },
       "Godzilla": {
-        "count": 3,
+        "count": 2,
         "category": "film_series",
         "mentioners": [
           "user:Ganon",
-          "user:Maestro84",
-          "user:unregistriert"
+          "user:Maestro84"
         ]
       },
       "WoW Forever": {

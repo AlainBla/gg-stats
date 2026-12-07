@@ -627,6 +627,43 @@ def test_scrape_article_merges_new_items_into_existing_user(monkeypatch):
     assert existing_user_items == [{"username": "alice", "items": [{"title": "My Game", "category": "game"}]}]
 
 
+def test_scrape_article_skips_known_comment_under_new_username(monkeypatch):
+    """A comment whose author now shows as 'unregistriert' (deleted account) is not re-enriched."""
+    alice = {"username": "alice", "text": "Ich freue mich sehr auf My Game diesen Monat!"}
+    existing_user_items = [{"username": "alice", "items": [{"title": "My Game", "category": "game"}]}]
+    existing_entry = _make_existing_entry(comment_count=1, user_items=existing_user_items)
+    existing_entry["comments_raw"] = [alice]
+
+    entry, enrich_calls = _run_scrape_with_new_comments(
+        monkeypatch,
+        existing_entry,
+        fresh_comments=[{"username": "unregistriert", "text": alice["text"]}],
+        enrich_result=[{"username": "unregistriert", "items": [{"title": "My Game", "category": "game"}]}],
+    )
+
+    assert enrich_calls == []
+    assert entry["user_items"] == existing_user_items
+    assert entry["item_stats"]["My Game"]["mentioners"] == ["editor:jörg_langer", "user:alice"]
+
+
+def test_scrape_article_enriches_only_unseen_parts_of_grouped_comments(monkeypatch):
+    """Comments are grouped per username; only parts never seen before (under any name) are enriched."""
+    alice = {"username": "alice", "text": "Ich freue mich sehr auf My Game diesen Monat!"}
+    newcomer = "Und ich auf New Game."
+    existing_user_items = [{"username": "alice", "items": [{"title": "My Game", "category": "game"}]}]
+    existing_entry = _make_existing_entry(comment_count=1, user_items=existing_user_items)
+    existing_entry["comments_raw"] = [alice]
+
+    _, enrich_calls = _run_scrape_with_new_comments(
+        monkeypatch,
+        existing_entry,
+        fresh_comments=[{"username": "unregistriert", "text": alice["text"] + "\n\n" + newcomer}],
+        enrich_result=[{"username": "unregistriert", "items": [{"title": "New Game", "category": "game"}]}],
+    )
+
+    assert enrich_calls == [[{"username": "unregistriert", "text": newcomer}]]
+
+
 # ---------------------------------------------------------------------------
 # discover_articles tests (basic URL construction)
 # ---------------------------------------------------------------------------
