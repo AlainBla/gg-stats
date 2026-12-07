@@ -103242,7 +103242,7 @@
     "month": "2026-11",
     "url": "/news/354802/darauf-freut-sich-die-redaktion-im-november-2026",
     "title": "Darauf freut sich die Redaktion im... November 2026",
-    "last_updated": "2026-11-30T22:21:35Z",
+    "last_updated": "2026-12-07T22:45:10Z",
     "comment_count": 86,
     "editors": [
       {
@@ -105330,6 +105330,1647 @@
         "category": "misc",
         "mentioners": [
           "user:AlexCartman"
+        ]
+      }
+    }
+  },
+  {
+    "month": "2026-12",
+    "url": "/news/356430/darauf-freut-sich-die-redaktion-im-dezember-2026",
+    "title": "Darauf freut sich die Redaktion im... Dezember 2026",
+    "last_updated": "2026-12-07T22:45:08Z",
+    "comment_count": 32,
+    "editors": [
+      {
+        "name": "Jörg Langer",
+        "items": [
+          {
+            "title": "Blade Runner 2099",
+            "category": "film_series"
+          },
+          {
+            "title": "Dune 3",
+            "category": "film_series"
+          },
+          {
+            "title": "War of the Ring – Two Decades Edition",
+            "category": "game"
+          },
+          {
+            "title": "Warriors of Middle Earth",
+            "category": "game"
+          },
+          {
+            "title": "Kings of Middle Earth",
+            "category": "game"
+          },
+          {
+            "title": "Lords of Middle Earth",
+            "category": "game"
+          },
+          {
+            "title": "Grand Theft Auto VI",
+            "category": "game"
+          },
+          {
+            "title": "Stalker 2: Heart of Chornobyl",
+            "category": "game"
+          },
+          {
+            "title": "Kingdom Come: Deliverance 2",
+            "category": "game"
+          }
+        ]
+      },
+      {
+        "name": "Hagen Gehritz",
+        "items": [
+          {
+            "title": "Hannes Herrmann",
+            "category": "film_series"
+          },
+          {
+            "title": "Avalon",
+            "category": "film_series"
+          },
+          {
+            "title": "Ghost in the Shell",
+            "category": "film_series"
+          },
+          {
+            "title": "Patlabor",
+            "category": "film_series"
+          },
+          {
+            "title": "Kazunori Ito",
+            "category": "film_series"
+          },
+          {
+            "title": "Mamoru Oshii",
+            "category": "film_series"
+          },
+          {
+            "title": "Scrubs",
+            "category": "film_series"
+          },
+          {
+            "title": "Dawn of War 4",
+            "category": "game"
+          },
+          {
+            "title": "Hela",
+            "category": "game"
+          },
+          {
+            "title": "Professor Layton und die Neue Welt des Dampfes",
+            "category": "game"
+          },
+          {
+            "title": "Professor Layton vs Phoenix Wright 2",
+            "category": "game"
+          }
+        ]
+      },
+      {
+        "name": "Benjamin Braun",
+        "items": [
+          {
+            "title": "Dune",
+            "category": "film_series"
+          },
+          {
+            "title": "Only Murders in the Building",
+            "category": "film_series"
+          },
+          {
+            "title": "Scrubs",
+            "category": "film_series"
+          },
+          {
+            "title": "Hör mal wer da hämmert",
+            "category": "film_series"
+          },
+          {
+            "title": "Grand Theft Auto VI",
+            "category": "game"
+          },
+          {
+            "title": "Hela - of Mice & Magic",
+            "category": "game"
+          },
+          {
+            "title": "Unravel",
+            "category": "game"
+          },
+          {
+            "title": "Cronos: Lazarus",
+            "category": "game"
+          },
+          {
+            "title": "Cronos - The New Dawn",
+            "category": "game"
+          },
+          {
+            "title": "Silent Hill 2",
+            "category": "game"
+          }
+        ]
+      },
+      {
+        "name": "Kai Schmidt",
+        "items": [
+          {
+            "title": "Hard Boiled",
+            "category": "film_series"
+          },
+          {
+            "title": "John Woo",
+            "category": "film_series"
+          },
+          {
+            "title": "Grand Theft Auto VI",
+            "category": "game"
+          }
+        ]
+      },
+      {
+        "name": "Christian Burtchen",
+        "items": [
+          {
+            "title": "Dune 3",
+            "category": "film_series"
+          },
+          {
+            "title": "Avengers: Doomsday",
+            "category": "film_series"
+          },
+          {
+            "title": "Cunk",
+            "category": "film_series"
+          },
+          {
+            "title": "Only Murders in the Building",
+            "category": "film_series"
+          },
+          {
+            "title": "Dawn of War 4",
+            "category": "game"
+          }
+        ]
+      },
+      {
+        "name": "Michael Hengst",
+        "items": [
+          {
+            "title": "Avengers: Doomsday",
+            "category": "film_series"
+          },
+          {
+            "title": "Children of Dune",
+            "category": "film_series"
+          },
+          {
+            "title": "Edge of Memories",
+            "category": "game"
+          },
+          {
+            "title": "Dragon Quest Monsters - Die welkende Welt",
+            "category": "game"
+          },
+          {
+            "title": "Anthem",
+            "category": "game"
+          },
+          {
+            "title": "The Road",
+            "category": "game"
+          },
+          {
+            "title": "Cormac McCarthy",
+            "category": "game"
+          },
+          {
+            "title": "Viggo Mortensen",
+            "category": "game"
+          },
+          {
+            "title": "Old Man's War",
+            "category": "film_series"
+          },
+          {
+            "title": "Red Rising",
+            "category": "film_series"
+          },
+          {
+            "title": "Pierce Brown",
+            "category": "film_series"
+          }
+        ]
+      },
+      {
+        "name": "Jens Bremicker",
+        "items": [
+          {
+            "title": "Avengers: Doomsday",
+            "category": "film_series"
+          },
+          {
+            "title": "Dune: Part Three",
+            "category": "film_series"
+          },
+          {
+            "title": "Robert Downey Jr.",
+            "category": "game"
+          },
+          {
+            "title": "Denis Villeneuves",
+            "category": "game"
+          },
+          {
+            "title": "Grand Theft Auto VI",
+            "category": "game"
+          },
+          {
+            "title": "WoW - Forever",
+            "category": "game"
+          },
+          {
+            "title": "Ocarine of Time",
+            "category": "game"
+          },
+          {
+            "title": "Path of Exile 2",
+            "category": "game"
+          },
+          {
+            "title": "Assetto Corsa Evo",
+            "category": "game"
+          }
+        ]
+      }
+    ],
+    "comments_raw": [
+      {
+        "username": "funrox",
+        "text": "Da der Dezember bei mir zu den arbeitsreichsten Monaten zählt (nur der Januar toppt das noch), habe ich wenig Zeit, über anderes nachzudenken.\nTrotzdem: Der DLC von Hollow Knight - Silksong ist fest eingeplant. Auch, wenn ich mich erst mit der Steuerung wieder vertraut machen muss.\nDaneben geht es am Samstag zum Weihnachtsbesuch nach Luxemburg. Eine willkommene Abwechslung."
+      },
+      {
+        "username": "Claus",
+        "text": "Ich freue mich auf sehr viel Urlaub, das kommende RG-Sonderheft (wieder als Buch, ju-huuu!), tolle Serien, die geschaut werden wollen, etwas Muße, um vielleicht endlich mal Red Dead Redemption zu spielen, viele eintreffende Bestellungen (bin gespannt, ob es die C64C Ultimate-Version vor Weihnachten schafft, und heissa, auf Weihnachtsmärkte, Kekse, Tee, Kuchen, Lindt-Weihnachtsmandeln, und all die anderen schönen Sachen, die in der Adventszeit passieren können. Fürchtet euch nicht!"
+      },
+      {
+        "username": "Green Yoshi",
+        "text": "Möchte mir im Dezember \"You Can See Everything\" und \"Dune 3\" anschauen.\nFür die Switch 2 kaufe ich mir wahrscheinlich Professor Layton und die Neue Welt des Dampfes.\nIn puncto Lesestoff freue ich mich auf Ausgabe 400 der M!Games, das Retro Gamer Sonderheft und das neue GEE-Magazin."
+      },
+      {
+        "username": "rammmses",
+        "text": "Dune 3 im Kino und GTA 6 natürlich weiter. Die Blade Runner Serie habe ich abgebrochen, da fehlt es einfach an Tiefe und die Handlung tritt ewig auf der Stelle."
+      },
+      {
+        "username": "Calmon",
+        "text": "Path of Exile 2 1.0 Release für mich im Dezember.  Vor allem weil sie auch eine Mac Version releasen. Perfekt für Macbook über die Feiertage!"
+      },
+      {
+        "username": "John of Gaunt",
+        "text": "Filme: Dune 3,wobei das auch erst Januar werden könnte. Außerdem verzichte ich dieses Jahr auf meine übliche Weihnachtsfilmrotation, habe nur für die Muppets eine Ausnahme gemacht.\nSpiele: Ganz klar GTA 6, besonders intensiv dann sicher im herbeigesehnten und dieses Jahr etwas längeren Weihnachtsurlaub. Und irgendwas noch nebenher, die ganze Zeit nur GTA ist ein wenig arg, aber da weiß ich noch nicht genauer was. Das Angebot zu Metroid Dread habe ich dummerweise verpasst, sonst wäre wohl das die Antwort gewesen."
+      },
+      {
+        "username": "Käpt'n Iglo",
+        "text": "Ich werde im Kino mit meiner Tochter den aktuellen Tribute-von-Panem-Film und eventuell noch Avengers: Doomsday anschauen. Im der Glotze freue ich mich auf die letzten Folgen der dritten Percy-Jackson-Staffel und auf jede Scrubs-Folge.\nBücher liegen einige auf meinem Nachttisch. Derzeit ist Die Kaiser von Rom kurz vor fertig.\nSpiele sind mir momentan seltsam schnuppe. Kommt aber sicher wieder.\n\nDas Stay-Forever-Buch hat sich leider auf den 6. Januar verschoben. Es klingt aber so, als hättest du trotzdem genug Lesestoff :)\nSchönen Urlaub wünsche ich!"
+      },
+      {
+        "username": "Funatic",
+        "text": "Obwohl ich die Bücher nie wirklich mochte und nur die ersten 3 Filme gesehen habe, ist in mir ein seltsames Interesse auf die Harry Potter Serie auf HBO erwacht. :-)\nIm Kino werde ich mir diese Wochen Wild Horse Nine anschauen und dann steht natürlich Dune 3 auf der Liste.\nLesetechnisch ist nun endlich \"Dungeon Crawler Carl\" auf deutsch erschienen und der erste Band war grossartig. Wer auch nur ein bisschen Gamingbezug hat und Humor ala Terry Pratchett mag muss reinlesen. Ich werde mich jedenfalls mit Freude in Band 2 stürzen, der just erschienen ist.\nAuf der Spieleseite werde ich Rund um die Weihnachtszeit die letzten beiden Tempel in Ocarina of Time lösen, ein paar Stunden in GTA 6 verbringen und vor allem massenweise Xenosabschaum in Dawn of War 4 vernichten."
+      },
+      {
+        "username": "duchess",
+        "text": "Dungeon Crawler Carl geht ganz schön durch die Decke, was?"
+      },
+      {
+        "username": "euph",
+        "text": "Hab den ersten Teil auch in kürzester Zeit durchgelesen und direkt Teil 2 gekauft.\n\nDer Dezember hat viele Optionen. ZELDA OoT nähert sich dem Ende und Rayman wartet schon. Dazu liegt ja vielleicht ein Code zu GTA6 unter dem Baum.\nDazu zieren einige neue Brettspiele das Regal, die natürlich ausprobiert werden wollen. Rooms&Roomies das \"Ikea-Brettspiel\", Urlaub planen in Holidays sowie Gotham retten in Gotham City Crimes.\nIns Kino will ich auch. Dune 3 mit der Familie und Avengers mit der Tochter steht auf dem Plan. Dazu wie immer im Dezember Fröhliche Weihnachten. Eine neue Serie haben wir noch nicht gestartet, nachdem wir gerade FAUDA auf Netflix beendet haben. Aber da wird sich was finden.\nZu lesen ist auch genug da. Das Retro Gamer Sonderheft, die deutsche Ausgabe vom Doom Guy, das PC Buch von Stay Forever sowie der dritte Teil von Dungeon Crawler wollen gelesen werden.\nAnsonsten natürlich noch ein bisschen Weihnachtsmarkt, ein Besuch in Frankreich und hoffentlich gemütliche Feiertage und ein paar Tage Urlaub.\n\nAch, das habe ich noch gar nicht mitbekommen. Danke für die Info und ja, Lesestoff ist genug vorhanden :-)"
+      },
+      {
+        "username": "Q-Bert",
+        "text": "Ich hab alle 8 Bücher von Carl gelesen und ohne Spoiler: Das Niveau bleibt durchgängig erhalten! Ich kann kaum sagen, welcher Teil mir am besten gefällt, weil mir ALLE gefallen :)\nAktuell bin ich in Buch 4 (von 13) von \"He who fights with monsters\" von Travis Deverell. Die Bücher 5-7 liegen schon hier, damit ich ohne Unterbrechung weiterlesen kann. Klare Empfehlung für alle Carl/Donut-Fans! Es ist ähnlich, aber doch ganz anders!"
+      },
+      {
+        "username": "Hannes Herrmann",
+        "text": "Die 13 Bücher mit Jason habe ich auch fast am Stück gelesen. Manchmal mekr man, dass die Texte ursprünglich nicht als Buch erschienen sind, da es einige Wiederholungen gibt. Aber das Worldbuilding und die Charakterisierung sind klasse."
+      },
+      {
+        "username": "Moe90",
+        "text": "[Kino] Gestern \"You Can See Everything\" gesehen. Den sollte man sich anschauen, ein sehr bizzares Erlebnis. Dune 3 habe ich Tickets für den 19.12. Und am 31.12. gehts vermutlich in den neuen Avengers.\n[Spiele] Queens Domain, ab dem 26.12.\n[Weiteres] Einige Magazine (zu Ende) lesen, Freunde treffen, und die Weihnachtstage genießen. Und irgendwie das Arbeitsjahr rumkriegen, es ist turbo viel los aktuell."
+      },
+      {
+        "username": "Bruno Lawrie",
+        "text": "[SPIELE]\nNeben GTA VI will ich ein paar dezent weihnachtsbezogene Spiele spielen:\n- Spider Man - Miles Morales (weihnachtliches New York)\n- Batman Arkham Origins (weihnachtliches Arkham City)\n- Vampire Bloodlines 2 (weihnachtliches Seattle)\n- Winter Games CPC464-Version (alte Familientradition)\nÜber die Feiertage ist dann noch der PC-MoJ auf dem Laptop dran.\n[FILME/SERIEN]\nSchau gerade täglich den schwedischen Julkalender und den norwegischen Julekalender. Nette Tradition von SVT und NRK, jeden Tag eine kurze Folge. Zwar auf Kinder ausgelegt, aber so gestaltet, dass man auch als Erwachsener was davon hat.\n[SONSTIGES]\nDen Dezemberstress irgendwie überstehen, dieses Jahr bin ich mit allem spät dran. Und die Zeit rast schon wieder extrem, schon der 7.12., argh.\nÜber Weihnachten geht es dann wie immer in die alte Heimat zu meinen Eltern.\nAls kleine Unterhaltung für kurze Ruhephasen hab ich mir einen Boox Picco gegönnt und Crosspoint als Firmware aufgespielt. Das ist ein winziger eReader mit ESP32 und 8MB RAM. Dadurch kann er so gut wie nichts, was aber seinen Charme hat. Anschalten, Buch weiterlesen, ausschalten. Hab mir gerade ein paar alte Weihnachtsklassiker von Project Gutenberg draufgepackt."
+      },
+      {
+        "username": "dr_daniel",
+        "text": "Danke Michael, für deine immer tollen Lesetips!"
+      },
+      {
+        "username": "Mario",
+        "text": "Hab mir gerade die ersten beiden Dune Filme nochmal auf UHD-BR angesehen und lese parallel das 6. Dune Buch. Bin also schon gut auf den Kinofilm eingestimmt. Avengers werde ich mir sicher auch ansehen. Ansonsten interessiert mich von den aktuellen Filmen auch noch I play Rocky.\nSchön hier zu lesen, dass es eine neue Staffel von Only Murders in the Building gibt, neben Ted Lasso meiner Meinung nach die beste der neueren Comedy Serien. Und ich bin auch gespannt wie die neue Harry Potter Serie so ist.\nBei den Spielen werde ich wahrscheinlich Witcher 3 weiterspielen, eventuell auch 007 oder eines der älteren Zeldas. Ich werde da wegen Urlaub sicher einige Zeit dafür haben. GTA 6 zündet bei mir trotzdem nicht richtig. Habe mich vom Hype mitreisen lassen, aber nach 25h finde ich es hauptsächlich langweilig. War aber noch nie der größte GTA Fan, mochte aber die beiden Red Deads und Vice City ganz gerne.\n\nEs ist einfach nur der Plot jeder einzelnen Weihnachtsromanze der letzten Jahre. Ich hab mich auch schon gewundert, dass denen nichts neues einfällt. Ist immer gleich. Die Superduperkarrierepowerfrau aus der Großstadt ist total gestresst hat für nix Zeit und wird irgendwie gezwungen Weihnachten in einer Kleinstadt zu verbringen. Wo sie irgendeinen Schwarm aus der Jugend trifft der nichts von der großen Welt weiß und total gechillt und bodenständig irgendeinem Handwerk nachgeht. Am Ende findet sie dort ihr Glück. Sie könnten es ja wenigstens einmal umgekehrt machen ;)"
+      },
+      {
+        "username": "Crizzo",
+        "text": "Filme & Serie:\nDune 3...Ticket im IMAX ist schon gebucht. :) Ganz vielleicht auch MCU-Gedöns, aber das weiß ich noch nicht.\n--\nSchau weiterhin Tulsa King und auch noch Lupin und The Gentlemen auf der Liste.\nSpiele:\nJoah, bisschen Alpakas in LS25 und ansonsten viel GTA 6 wirds werden. Daneben immer mal wieder ein Rennspiel am Simulator einlegen.\nSonstiges:\nBücher...ich hab noch 4 aufm PoS, aber Der Herr der Ringe (bin bei ca. S. 950) liest sich nicht mal eben soweg. Und auch die nicht so Deluxe-Edition War of the Ring will gespielt werden. Ich brauch nen größen Tisch...\n\nKlingt nach eine Romanze oder so. Schaut er wohl. Ka, ob Serie oder Film. :shrug:"
+      },
+      {
+        "username": "Lencer",
+        "text": "Dune 3 am 15.12., Teil 1 und 2 bis dahin wiederholt auf Bluray gesehen. Weihnachten hoffentlich wieder genug Zeit zum Zocken. Wahrscheinlich Transport Fever 3."
+      },
+      {
+        "username": "Sokar",
+        "text": "[SPIELE/BRETTSPIELE]\nEigentlich Dawn of War 4, aber mangels Hardware muss das bis Anfang nächsten Jahres warten, siehe weiter unten.\nStattdessen habe ich meine letztes GBA-Spiel angefangen, Pokemon Smaragd. Auch, weil Ende Februar 2027 die Pokemon Bank abgeschaltet wird und ich dann keine Taschenmonster aus älteren Edition zum Cloud-Dienst Pokemon Home übertragen kann, was ich gerne noch mitnehmen würde. Ansonsten will ich noch in Theos reinschauen, mal sehen wie weit ich komme. Da kam mir ungeplant Kingdom - Two Crowns dazwischen, da habe ich aber alle fünf Inseln von den Greed befreit, die DLCs kommen später dran.\n[FILME/SERIEN]\nStargate:Atlantis bin ich bei S5E15. Bin nicht mit allen Änderungen zw. dritter und vierte Staffel einverstanden. Ich kann versehen dass die Macher frischen Wind wollten, aber irgendwie zündete das bei mir nicht. Die fünfte Staffel wirkt zu Anfang düsterer und tragischer, das ist schon ein deutliche Änderung im Ton der Serie. Mittlerweile hat sie sich aber wieder im gewohnten Ton eingependelt. Wenn ich durch bin, will ich Stargate: Origins schauen, mal schauen ob ich dann noch Lust auf Universe habe. Die zweite Staffel des Scrubs Reboot bin ich schon fast durch, weil auf englisch diese Woche die letzte Folge der Staffel kommt ;)\nIm Kino bin ich sehr gespannt auf Dune Part 3, der überraschend schnell kommt. Hatte eigentlich gedacht, Denis Villeneuve will erst etwas Zeit vergehen lassen, damit die Darsteller älter sind, analog zum Zeitsprung im Buch. Jetzt kommt es anders, muss nur schauen, wo ich den unterbringe.\n[SONSTIGES]\nWohnungssuche beendet. Ab Januar werde ich Einwohner des Markt Manching, ein Konzept, dass mir als Schwabe bisher völlig unbekannt ist. Umzug über die Feiertage, Ankommen dann Anfang Januar."
+      },
+      {
+        "username": "yesnocancel",
+        "text": "Kann irgendwer den Burtchen-Part übersetzen?"
+      },
+      {
+        "username": "Sciron",
+        "text": "Spiele: Auch nach über 90 Stunden hat mich GTA 6 immer noch fest im Griff und das wird sich diesen Monat wohl auch nicht mehr groß ändern. Es ist bei Weitem nicht perfekt, aber es gibt einfach ständig was zu tun und selbst nach dem Ende der Story dürften mich die Nebenaufgaben und das Erkunden der Welt noch eine Weile beschäftigen.\nLesen: Ackere mich grade durch den Golden Kamuy-Manga und sollte damit bald durch sein. Begeistert mich immer noch sehr und vielleicht schaue ich danach mal in die Filme bzw. Serie rein, die es aktuell auf Netflix gibt."
+      },
+      {
+        "username": "Ganon",
+        "text": "Ich freue mich vor allem auf den Dunesday. Allerdings interessieren mich die Avengers deutlich mehr als der Wüstenplanet, sorry. Wird aber sicher beides für ordentliches Leinwandspektakel gut sein. Sehr ärgerlich, dass unser IMAX noch geschlossen ist, aber kann man nichts machen... Gespannt bin ich auch auf die Netflix-Filme Ray Gunn (Animation für Erwachsene von Brad Bird) und The Further Mis-Adventures of Cliff Booth (Fincher/Tarantino/Pitt).\nMein Wartespiel für Dezember ist schon erschienen, ich habe es aber noch nicht gespielt. Ich warte mal bis zu meinem Urlaubsbeginn Ende nächster Woche und hoffe, dass es bis dahin den einen oder anderen Performance-Patch für Dawn of War 4 gibt.\nApropos Urlaub: Hoffentlich viel Zeit zum Zocken und Streamen neben den üblichen Feiertagsaktivitäten. Muss wirklich mal sein.\n\nJa. Hätte gerne den neuen Godzilla, Cliff Booth und Dune 3 im IMAX gesehen, aber is halt nich. :/"
+      },
+      {
+        "username": "AlexCartman",
+        "text": "Hört sich nach IMAX Frankfurt an …\n\nHauptsache es macht überhaupt wieder auf. 20 Jahre ohne haben mir gereicht.\n\n@Jörg: Woran erkenne ich, dass Dune 3 auf 35mm läuft und nicht digital? In „meinem“ Kino finde ich dazu nichts. Aber Karten sind gekauft. ;)\nBücher: Wie immer Rivers of London weiter, bin inzwischen bei „False Value“.\nSpiele: Persona 3 FES weiter, außerdem haben wir mal wieder Agricola rausgeholt und machen jetzt noch ein paar Spiele, bis die Regeln wieder richtig sitzen.\nDas alles wird aber erst im der Woche vor Weihnachten was, bis dahin ist Jahresendspurt auf der Arbeit."
+      },
+      {
+        "username": "Alain",
+        "text": "@Hagen: Avalon ist ein schöner Film, wenn er damals bei mir schon ganz schön sacken musste. Man muss da auch bedenken dass der ja bald 25 Jahre alt ist. Puh... Ist glaube ich auch 20 Jahre her, dass ich ihn gesehen habe.\n# FILME/SERIEN\n- Tulsa King Staffel 4. Aber irgendwie machen die auch jedesmal das gleiche...\n- Peacemaker. Hab mich schlappgelacht. Ich habe noch keine Serie mit so hoher Frequenz von WTF-Momenten gesehen. Nun steht noch das Ende von Staffel 2 an.\n- Suicide Squad (2) hab ich auch gleich nachgeholt. Laterns mochte ich ja auch und da gibt es ja auch die eine oder andere Querreferenz. Dummerweise ist ja James Gunn wohl nicht mehr bei DC. Eigentlich konnte ich mit den ganzen Superhelden-Comic basierenden Serien und Filmen nicht viel anfangen. Batman war immer eine Ausnahme. Spiderman auch zum Teil. Und Guardians of the Galaxy die einzigen aus der Marvel Riege. Hab aber noch so einiges aus dem DCU nachzuholen - vielleicht noch diesen Monat?\n# Spiele / Brettspiele\n- Nivalis Nights wird sicher weiter gespielt.\n- Starfield vermutlich auch. Zumindest noch ein bischen.\n- Apple Crumble von den Duck Detective Machern interssiert mich und das wird gleich Anfang Dezember released... Na gut; bereits durchgespielt.\n- Da ist noch dieses Spiel was am 19.11. released wurde: Volvy's Adventure\n# SONSTIGES\n- Weihnachten. Ein Wichtel ist bei uns einzogen und macht unsere Zeitpläne zu nichte."
+      }
+    ],
+    "user_items": [
+      {
+        "username": "funrox",
+        "items": [
+          {
+            "title": "Hollow Knight: Silksong",
+            "category": "game"
+          }
+        ]
+      },
+      {
+        "username": "Claus",
+        "items": [
+          {
+            "title": "RG-Sonderheft",
+            "category": "misc"
+          },
+          {
+            "title": "Red Dead Redemption",
+            "category": "game"
+          },
+          {
+            "title": "C64C Ultimate-Version",
+            "category": "misc"
+          }
+        ]
+      },
+      {
+        "username": "Green Yoshi",
+        "items": [
+          {
+            "title": "You Can See Everything",
+            "category": "film_series"
+          },
+          {
+            "title": "Dune 3",
+            "category": "film_series"
+          },
+          {
+            "title": "Professor Layton und die Neue Welt des Dampfes",
+            "category": "game"
+          },
+          {
+            "title": "M!Games Ausgabe 400",
+            "category": "misc"
+          },
+          {
+            "title": "Retro Gamer Sonderheft",
+            "category": "misc"
+          },
+          {
+            "title": "GEE-Magazin",
+            "category": "misc"
+          }
+        ]
+      },
+      {
+        "username": "rammmses",
+        "items": [
+          {
+            "title": "Dune 3",
+            "category": "film_series"
+          },
+          {
+            "title": "Grand Theft Auto VI",
+            "category": "game"
+          }
+        ]
+      },
+      {
+        "username": "Calmon",
+        "items": [
+          {
+            "title": "Path of Exile 2",
+            "category": "game"
+          }
+        ]
+      },
+      {
+        "username": "John of Gaunt",
+        "items": [
+          {
+            "title": "Dune 3",
+            "category": "film_series"
+          },
+          {
+            "title": "Muppets",
+            "category": "film_series"
+          },
+          {
+            "title": "Grand Theft Auto VI",
+            "category": "game"
+          },
+          {
+            "title": "Metroid Dread",
+            "category": "game"
+          }
+        ]
+      },
+      {
+        "username": "Käpt'n Iglo",
+        "items": [
+          {
+            "title": "Tribute von Panem",
+            "category": "film_series"
+          },
+          {
+            "title": "Avengers: Doomsday",
+            "category": "film_series"
+          },
+          {
+            "title": "Percy Jackson",
+            "category": "film_series"
+          },
+          {
+            "title": "Scrubs",
+            "category": "film_series"
+          }
+        ]
+      },
+      {
+        "username": "Funatic",
+        "items": [
+          {
+            "title": "Harry Potter",
+            "category": "film_series"
+          },
+          {
+            "title": "Wild Horse Nine",
+            "category": "film_series"
+          },
+          {
+            "title": "Dune 3",
+            "category": "film_series"
+          },
+          {
+            "title": "Dungeon Crawler Carl",
+            "category": "misc"
+          },
+          {
+            "title": "Ocarina of Time",
+            "category": "game"
+          },
+          {
+            "title": "Grand Theft Auto VI",
+            "category": "game"
+          },
+          {
+            "title": "Dawn of War 4",
+            "category": "game"
+          }
+        ]
+      },
+      {
+        "username": "duchess",
+        "items": [
+          {
+            "title": "Dungeon Crawler Carl",
+            "category": "unknown"
+          }
+        ]
+      },
+      {
+        "username": "euph",
+        "items": [
+          {
+            "title": "ZELDA OoT",
+            "category": "game"
+          },
+          {
+            "title": "Rayman",
+            "category": "game"
+          },
+          {
+            "title": "GTA6",
+            "category": "game"
+          },
+          {
+            "title": "Rooms&Roomies",
+            "category": "game"
+          },
+          {
+            "title": "Holidays",
+            "category": "game"
+          },
+          {
+            "title": "Gotham City Crimes",
+            "category": "game"
+          },
+          {
+            "title": "Dune 3",
+            "category": "film_series"
+          },
+          {
+            "title": "Avengers",
+            "category": "film_series"
+          },
+          {
+            "title": "Retro Gamer Sonderheft",
+            "category": "misc"
+          },
+          {
+            "title": "Doom Guy",
+            "category": "misc"
+          },
+          {
+            "title": "PC Buch von Stay Forever",
+            "category": "misc"
+          },
+          {
+            "title": "Dungeon Crawler",
+            "category": "misc"
+          }
+        ]
+      },
+      {
+        "username": "Q-Bert",
+        "items": [
+          {
+            "title": "He who fights with monsters",
+            "category": "misc"
+          }
+        ]
+      },
+      {
+        "username": "Moe90",
+        "items": [
+          {
+            "title": "Dune 3",
+            "category": "film_series"
+          },
+          {
+            "title": "Avengers",
+            "category": "film_series"
+          },
+          {
+            "title": "Queens Domain",
+            "category": "game"
+          }
+        ]
+      },
+      {
+        "username": "Bruno Lawrie",
+        "items": [
+          {
+            "title": "Spider Man - Miles Morales",
+            "category": "game"
+          },
+          {
+            "title": "Batman Arkham Origins",
+            "category": "game"
+          },
+          {
+            "title": "Vampire Bloodlines 2",
+            "category": "game"
+          },
+          {
+            "title": "Winter Games CPC464-Version",
+            "category": "game"
+          },
+          {
+            "title": "PC-MoJ",
+            "category": "game"
+          },
+          {
+            "title": "schwedischen Julkalender",
+            "category": "film_series"
+          },
+          {
+            "title": "norwegischen Julekalender",
+            "category": "film_series"
+          }
+        ]
+      },
+      {
+        "username": "Mario",
+        "items": [
+          {
+            "title": "Avengers",
+            "category": "film_series"
+          },
+          {
+            "title": "I play Rocky",
+            "category": "film_series"
+          },
+          {
+            "title": "Ted Lasso",
+            "category": "film_series"
+          },
+          {
+            "title": "Harry Potter Serie",
+            "category": "film_series"
+          }
+        ]
+      },
+      {
+        "username": "Crizzo",
+        "items": [
+          {
+            "title": "Dune 3",
+            "category": "film_series"
+          },
+          {
+            "title": "Tulsa King",
+            "category": "film_series"
+          },
+          {
+            "title": "Lupin",
+            "category": "film_series"
+          },
+          {
+            "title": "The Gentlemen",
+            "category": "film_series"
+          },
+          {
+            "title": "LS25",
+            "category": "game"
+          },
+          {
+            "title": "Grand Theft Auto VI",
+            "category": "game"
+          },
+          {
+            "title": "War of the Ring",
+            "category": "game"
+          }
+        ]
+      },
+      {
+        "username": "Lencer",
+        "items": [
+          {
+            "title": "Dune 3",
+            "category": "film_series"
+          },
+          {
+            "title": "Transport Fever 3",
+            "category": "game"
+          }
+        ]
+      },
+      {
+        "username": "Sokar",
+        "items": [
+          {
+            "title": "Dawn of War 4",
+            "category": "game"
+          },
+          {
+            "title": "Stargate: Origins",
+            "category": "film_series"
+          },
+          {
+            "title": "Dune Part 3",
+            "category": "film_series"
+          }
+        ]
+      },
+      {
+        "username": "Sciron",
+        "items": [
+          {
+            "title": "Grand Theft Auto VI",
+            "category": "game"
+          },
+          {
+            "title": "Golden Kamuy",
+            "category": "misc"
+          }
+        ]
+      },
+      {
+        "username": "Ganon",
+        "items": [
+          {
+            "title": "Avengers: Doomsday",
+            "category": "film_series"
+          },
+          {
+            "title": "Dune",
+            "category": "film_series"
+          },
+          {
+            "title": "Ray Gunn",
+            "category": "film_series"
+          },
+          {
+            "title": "The Further Mis-Adventures of Cliff Booth",
+            "category": "film_series"
+          },
+          {
+            "title": "Dawn of War 4",
+            "category": "game"
+          },
+          {
+            "title": "Godzilla",
+            "category": "film_series"
+          },
+          {
+            "title": "Dune 3",
+            "category": "film_series"
+          }
+        ]
+      },
+      {
+        "username": "AlexCartman",
+        "items": [
+          {
+            "title": "Rivers of London",
+            "category": "misc"
+          },
+          {
+            "title": "Persona 3 FES",
+            "category": "game"
+          },
+          {
+            "title": "Agricola",
+            "category": "game"
+          }
+        ]
+      },
+      {
+        "username": "Alain",
+        "items": [
+          {
+            "title": "Tulsa King Staffel 4",
+            "category": "film_series"
+          },
+          {
+            "title": "Peacemaker",
+            "category": "film_series"
+          },
+          {
+            "title": "Suicide Squad (2)",
+            "category": "film_series"
+          },
+          {
+            "title": "Nivalis Nights",
+            "category": "game"
+          },
+          {
+            "title": "Starfield",
+            "category": "game"
+          },
+          {
+            "title": "Apple Crumble",
+            "category": "game"
+          },
+          {
+            "title": "Volvy's Adventure",
+            "category": "game"
+          },
+          {
+            "title": "Weihnachten",
+            "category": "misc"
+          }
+        ]
+      }
+    ],
+    "item_stats": {
+      "Blade Runner 2099": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "editor:jörg_langer"
+        ]
+      },
+      "Dune 3": {
+        "count": 11,
+        "category": "film_series",
+        "mentioners": [
+          "editor:jörg_langer",
+          "editor:christian_burtchen",
+          "user:Green Yoshi",
+          "user:rammmses",
+          "user:John of Gaunt",
+          "user:Funatic",
+          "user:euph",
+          "user:Moe90",
+          "user:Crizzo",
+          "user:Lencer",
+          "user:Ganon"
+        ]
+      },
+      "War of the Ring – Two Decades Edition": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "editor:jörg_langer"
+        ]
+      },
+      "Warriors of Middle Earth": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "editor:jörg_langer"
+        ]
+      },
+      "Kings of Middle Earth": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "editor:jörg_langer"
+        ]
+      },
+      "Lords of Middle Earth": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "editor:jörg_langer"
+        ]
+      },
+      "Grand Theft Auto VI": {
+        "count": 9,
+        "category": "game",
+        "mentioners": [
+          "editor:jörg_langer",
+          "editor:benjamin_braun",
+          "editor:kai_schmidt",
+          "editor:jens_bremicker",
+          "user:rammmses",
+          "user:John of Gaunt",
+          "user:Funatic",
+          "user:Crizzo",
+          "user:Sciron"
+        ]
+      },
+      "Stalker 2: Heart of Chornobyl": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "editor:jörg_langer"
+        ]
+      },
+      "Kingdom Come: Deliverance 2": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "editor:jörg_langer"
+        ]
+      },
+      "Hannes Herrmann": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "editor:hagen_gehritz"
+        ]
+      },
+      "Avalon": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "editor:hagen_gehritz"
+        ]
+      },
+      "Ghost in the Shell": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "editor:hagen_gehritz"
+        ]
+      },
+      "Patlabor": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "editor:hagen_gehritz"
+        ]
+      },
+      "Kazunori Ito": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "editor:hagen_gehritz"
+        ]
+      },
+      "Mamoru Oshii": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "editor:hagen_gehritz"
+        ]
+      },
+      "Scrubs": {
+        "count": 3,
+        "category": "film_series",
+        "mentioners": [
+          "editor:hagen_gehritz",
+          "editor:benjamin_braun",
+          "user:Käpt'n Iglo"
+        ]
+      },
+      "Dawn of War 4": {
+        "count": 5,
+        "category": "game",
+        "mentioners": [
+          "editor:hagen_gehritz",
+          "editor:christian_burtchen",
+          "user:Funatic",
+          "user:Sokar",
+          "user:Ganon"
+        ]
+      },
+      "Hela": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "editor:hagen_gehritz"
+        ]
+      },
+      "Professor Layton und die Neue Welt des Dampfes": {
+        "count": 2,
+        "category": "game",
+        "mentioners": [
+          "editor:hagen_gehritz",
+          "user:Green Yoshi"
+        ]
+      },
+      "Professor Layton vs Phoenix Wright 2": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "editor:hagen_gehritz"
+        ]
+      },
+      "Dune": {
+        "count": 2,
+        "category": "film_series",
+        "mentioners": [
+          "editor:benjamin_braun",
+          "user:Ganon"
+        ]
+      },
+      "Only Murders in the Building": {
+        "count": 2,
+        "category": "film_series",
+        "mentioners": [
+          "editor:benjamin_braun",
+          "editor:christian_burtchen"
+        ]
+      },
+      "Hör mal wer da hämmert": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "editor:benjamin_braun"
+        ]
+      },
+      "Hela - of Mice & Magic": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "editor:benjamin_braun"
+        ]
+      },
+      "Unravel": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "editor:benjamin_braun"
+        ]
+      },
+      "Cronos: Lazarus": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "editor:benjamin_braun"
+        ]
+      },
+      "Cronos - The New Dawn": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "editor:benjamin_braun"
+        ]
+      },
+      "Silent Hill 2": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "editor:benjamin_braun"
+        ]
+      },
+      "Hard Boiled": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "editor:kai_schmidt"
+        ]
+      },
+      "John Woo": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "editor:kai_schmidt"
+        ]
+      },
+      "Avengers: Doomsday": {
+        "count": 5,
+        "category": "film_series",
+        "mentioners": [
+          "editor:christian_burtchen",
+          "editor:michael_hengst",
+          "editor:jens_bremicker",
+          "user:Käpt'n Iglo",
+          "user:Ganon"
+        ]
+      },
+      "Cunk": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "editor:christian_burtchen"
+        ]
+      },
+      "Children of Dune": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "editor:michael_hengst"
+        ]
+      },
+      "Edge of Memories": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "editor:michael_hengst"
+        ]
+      },
+      "Dragon Quest Monsters - Die welkende Welt": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "editor:michael_hengst"
+        ]
+      },
+      "Anthem": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "editor:michael_hengst"
+        ]
+      },
+      "The Road": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "editor:michael_hengst"
+        ]
+      },
+      "Cormac McCarthy": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "editor:michael_hengst"
+        ]
+      },
+      "Viggo Mortensen": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "editor:michael_hengst"
+        ]
+      },
+      "Old Man's War": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "editor:michael_hengst"
+        ]
+      },
+      "Red Rising": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "editor:michael_hengst"
+        ]
+      },
+      "Pierce Brown": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "editor:michael_hengst"
+        ]
+      },
+      "Dune: Part Three": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "editor:jens_bremicker"
+        ]
+      },
+      "Robert Downey Jr.": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "editor:jens_bremicker"
+        ]
+      },
+      "Denis Villeneuves": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "editor:jens_bremicker"
+        ]
+      },
+      "WoW - Forever": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "editor:jens_bremicker"
+        ]
+      },
+      "Ocarine of Time": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "editor:jens_bremicker"
+        ]
+      },
+      "Path of Exile 2": {
+        "count": 2,
+        "category": "game",
+        "mentioners": [
+          "editor:jens_bremicker",
+          "user:Calmon"
+        ]
+      },
+      "Assetto Corsa Evo": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "editor:jens_bremicker"
+        ]
+      },
+      "Hollow Knight: Silksong": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "user:funrox"
+        ]
+      },
+      "RG-Sonderheft": {
+        "count": 1,
+        "category": "misc",
+        "mentioners": [
+          "user:Claus"
+        ]
+      },
+      "Red Dead Redemption": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "user:Claus"
+        ]
+      },
+      "C64C Ultimate-Version": {
+        "count": 1,
+        "category": "misc",
+        "mentioners": [
+          "user:Claus"
+        ]
+      },
+      "You Can See Everything": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "user:Green Yoshi"
+        ]
+      },
+      "M!Games Ausgabe 400": {
+        "count": 1,
+        "category": "misc",
+        "mentioners": [
+          "user:Green Yoshi"
+        ]
+      },
+      "Retro Gamer Sonderheft": {
+        "count": 2,
+        "category": "misc",
+        "mentioners": [
+          "user:Green Yoshi",
+          "user:euph"
+        ]
+      },
+      "GEE-Magazin": {
+        "count": 1,
+        "category": "misc",
+        "mentioners": [
+          "user:Green Yoshi"
+        ]
+      },
+      "Muppets": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "user:John of Gaunt"
+        ]
+      },
+      "Metroid Dread": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "user:John of Gaunt"
+        ]
+      },
+      "Tribute von Panem": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "user:Käpt'n Iglo"
+        ]
+      },
+      "Percy Jackson": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "user:Käpt'n Iglo"
+        ]
+      },
+      "Harry Potter": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "user:Funatic"
+        ]
+      },
+      "Wild Horse Nine": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "user:Funatic"
+        ]
+      },
+      "Dungeon Crawler Carl": {
+        "count": 2,
+        "category": "misc",
+        "mentioners": [
+          "user:Funatic",
+          "user:duchess"
+        ]
+      },
+      "Ocarina of Time": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "user:Funatic"
+        ]
+      },
+      "ZELDA OoT": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "user:euph"
+        ]
+      },
+      "Rayman": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "user:euph"
+        ]
+      },
+      "GTA6": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "user:euph"
+        ]
+      },
+      "Rooms&Roomies": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "user:euph"
+        ]
+      },
+      "Holidays": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "user:euph"
+        ]
+      },
+      "Gotham City Crimes": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "user:euph"
+        ]
+      },
+      "Avengers": {
+        "count": 3,
+        "category": "film_series",
+        "mentioners": [
+          "user:euph",
+          "user:Moe90",
+          "user:Mario"
+        ]
+      },
+      "Doom Guy": {
+        "count": 1,
+        "category": "misc",
+        "mentioners": [
+          "user:euph"
+        ]
+      },
+      "PC Buch von Stay Forever": {
+        "count": 1,
+        "category": "misc",
+        "mentioners": [
+          "user:euph"
+        ]
+      },
+      "Dungeon Crawler": {
+        "count": 1,
+        "category": "misc",
+        "mentioners": [
+          "user:euph"
+        ]
+      },
+      "He who fights with monsters": {
+        "count": 1,
+        "category": "misc",
+        "mentioners": [
+          "user:Q-Bert"
+        ]
+      },
+      "Queens Domain": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "user:Moe90"
+        ]
+      },
+      "Spider Man - Miles Morales": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "user:Bruno Lawrie"
+        ]
+      },
+      "Batman Arkham Origins": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "user:Bruno Lawrie"
+        ]
+      },
+      "Vampire Bloodlines 2": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "user:Bruno Lawrie"
+        ]
+      },
+      "Winter Games CPC464-Version": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "user:Bruno Lawrie"
+        ]
+      },
+      "PC-MoJ": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "user:Bruno Lawrie"
+        ]
+      },
+      "schwedischen Julkalender": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "user:Bruno Lawrie"
+        ]
+      },
+      "norwegischen Julekalender": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "user:Bruno Lawrie"
+        ]
+      },
+      "I play Rocky": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "user:Mario"
+        ]
+      },
+      "Ted Lasso": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "user:Mario"
+        ]
+      },
+      "Harry Potter Serie": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "user:Mario"
+        ]
+      },
+      "Tulsa King": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "user:Crizzo"
+        ]
+      },
+      "Lupin": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "user:Crizzo"
+        ]
+      },
+      "The Gentlemen": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "user:Crizzo"
+        ]
+      },
+      "LS25": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "user:Crizzo"
+        ]
+      },
+      "War of the Ring": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "user:Crizzo"
+        ]
+      },
+      "Transport Fever 3": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "user:Lencer"
+        ]
+      },
+      "Stargate: Origins": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "user:Sokar"
+        ]
+      },
+      "Dune Part 3": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "user:Sokar"
+        ]
+      },
+      "Golden Kamuy": {
+        "count": 1,
+        "category": "misc",
+        "mentioners": [
+          "user:Sciron"
+        ]
+      },
+      "Ray Gunn": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "user:Ganon"
+        ]
+      },
+      "The Further Mis-Adventures of Cliff Booth": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "user:Ganon"
+        ]
+      },
+      "Godzilla": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "user:Ganon"
+        ]
+      },
+      "Rivers of London": {
+        "count": 1,
+        "category": "misc",
+        "mentioners": [
+          "user:AlexCartman"
+        ]
+      },
+      "Persona 3 FES": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "user:AlexCartman"
+        ]
+      },
+      "Agricola": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "user:AlexCartman"
+        ]
+      },
+      "Tulsa King Staffel 4": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "user:Alain"
+        ]
+      },
+      "Peacemaker": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "user:Alain"
+        ]
+      },
+      "Suicide Squad (2)": {
+        "count": 1,
+        "category": "film_series",
+        "mentioners": [
+          "user:Alain"
+        ]
+      },
+      "Nivalis Nights": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "user:Alain"
+        ]
+      },
+      "Starfield": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "user:Alain"
+        ]
+      },
+      "Apple Crumble": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "user:Alain"
+        ]
+      },
+      "Volvy's Adventure": {
+        "count": 1,
+        "category": "game",
+        "mentioners": [
+          "user:Alain"
+        ]
+      },
+      "Weihnachten": {
+        "count": 1,
+        "category": "misc",
+        "mentioners": [
+          "user:Alain"
         ]
       }
     }

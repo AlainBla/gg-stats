@@ -23365,5 +23365,38 @@
         "percent": 10.0
       }
     ]
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Sonntagsfrage: Werdet ihr GTA 6 spielen?",
+    "votes": 426,
+    "url": "/news/356333/sonntagsfrage-werdet-ihr-gta-6-spielen",
+    "options": [
+      {
+        "label": "Ich bin schon dabei",
+        "votes": 117,
+        "percent": 27.0
+      },
+      {
+        "label": "Ja, noch dieses Jahr",
+        "votes": 14,
+        "percent": 3.0
+      },
+      {
+        "label": "Ziemlich sicher, aber später bzw. auf PC",
+        "votes": 142,
+        "percent": 33.0
+      },
+      {
+        "label": "Ich überlege noch",
+        "votes": 46,
+        "percent": 11.0
+      },
+      {
+        "label": "Nein",
+        "votes": 107,
+        "percent": 25.0
+      }
+    ]
   }
 ]
